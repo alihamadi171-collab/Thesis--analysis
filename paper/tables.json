@@ -1,0 +1,21 @@
+{
+"participants": {"caption":"Table 1. Participant characteristics and work at the time of interview.","rows":[["Code","Gender","Age","Setting","Work at time of interview"],
+["E1","Woman","51","Camp","None; short-term organisation contract ended a month earlier"],
+["E2","Man","50","Camp","None; rotating three-month guard turns in the past"],
+["E3","Man","50","Camp","None; past farm, municipal cleaning and guard work"],
+["E4","Man","55","Camp","None; past metalwork and electrical cable work"],
+["E5","Woman","54","Urban (Amman)","Occasional home-based food orders"],
+["E6","Woman","56","Urban (Amman)","Garment workshop, about eight years"],
+["E7","Man","65","Urban (Amman)","Informal work"],
+["E8","Man","57","Urban (Amman)","Selling in a friend's shop for about a month"],
+["E9","Woman","50","Camp","Children's coach and facilitator with an organisation since 2019"],
+["E10","Man","55","Camp","Occasional day labour; past guard, farm and construction work"]],
+"note":"Note. Ages are as recorded in the study's demographic table. \"Work at time of interview\" distinguishes an ongoing job or work arrangement (formal or informal) from occasional or past activity, as described by participants."},
+"themes": {"caption":"Table 2. Themes, subthemes and contributing codes.","rows":[["Theme","Subthemes","Main codes"],
+["1. Work, identity and family roles","Work before displacement; rupture (\"back to square one\"); work, income and \"weight\"; reconfigured provider roles; gendered pathways into work","PAST-WORK, PAST-STATUS, WAR-LOSS, DIG-WORK, REGARD, ROLE-PROVIDER, ROLE-SHIFT, GENDER"],
+["2. Constrained and precarious routes to economic participation","Fragmented, informal and insecure work; age as a gatekeeping criterion and its contestation; legal, financial, programme, health and care barriers; skills left unused","WORK-JO, WORK-PRECARIOUS, BAR-AGE, NEG-AGE, BAR-LEGAL, BAR-CAPITAL, BAR-PROGRAM, BAR-HEALTH, BAR-CARE, SKILL"],
+["3. Economic insecurity and its psychological and family consequences","The arithmetic of survival; the humiliation of need; distress, idleness and a narrowing social life; effects on the family","AID, UNCERTAIN, DIG-NEED, WB-DISTRESS, WB-ISOL, HEALTH, DAILY"],
+["4. Psychological resilience and coping","Faith and acceptance; family as purpose and obligation; persistence and learning; the relief of being occupied and its limits","COPE-FAITH, COPE-FAMILY, COPE-SELF, WB-RELIEF, WB-PROD"],
+["5. Future hopes, rebuilding and age-inclusive support","Personal aspirations and return; the generation's role in rebuilding; contributing now amid social strain; requests for projects, fair access and recognition; conditional and divergent hopes","FUT-ASPIRE, FUT-RETURN, FUT-REBUILD, FUT-LIMIT, CONTRIB, SOCIAL, SOCIAL-STRAIN, PROG-NEED, RIGHTS"]],
+"note":"Note. All five themes include contributions from all ten participants; divergent accounts are reported within each theme."}
+}

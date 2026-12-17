@@ -61,7 +61,7 @@ Trustworthiness was supported by a complete audit trail in which every transcrip
 
 ## 3.6. Ethical Considerations
 
-The research proposal, including its ethical procedures, was reviewed and approved by the university's Graduate Studies Council before data collection. Participants gave verbal informed consent, recorded at the start of each interview, after being told that participation was voluntary, that they could decline any question or stop at any time, and that no material benefit would follow. Participants were offered pauses when they became upset. Names and identifying details were removed before any material was processed with online translation or AI tools, and uploaded files were deleted afterwards. Passages containing sensitive disclosures are not quoted {ClarkKazak2017,Mackenzie2007}.
+The research proposal, including its ethical procedures, was reviewed and approved by the Graduate Studies Council of the German Jordanian University (Ticket No. 88761) before data collection. Participants gave verbal informed consent, recorded at the start of each interview, after being told that participation was voluntary, that they could decline any question or stop at any time, and that no material benefit would follow. Participants were offered pauses when they became upset. Names and identifying details were removed before any material was processed with online translation or AI tools, and uploaded files were deleted afterwards. Passages containing sensitive disclosures are not quoted {ClarkKazak2017,Mackenzie2007}.
 
 # 4. Results
 

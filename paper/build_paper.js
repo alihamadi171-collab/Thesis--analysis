@@ -17,7 +17,9 @@ for(const raw of src.split('\n')){const l=raw.trim();if(!l)continue;
  if(l.startsWith('@title ')){title=l.slice(7);continue}if(l.startsWith('@type ')){type=l.slice(6);continue}
  if(l.startsWith('@abstract ')){abstract=l.slice(10);
   kids.push(para(type,{i:true,size:18,al:AlignmentType.LEFT}));kids.push(para(title,{b:true,size:36,al:AlignmentType.LEFT,after:200,line:360}));
-  kids.push(para('[Author names and affiliations removed for double-blind review]',{i:true,size:18,al:AlignmentType.LEFT,after:240}));
+  kids.push(para('Ali Ahmad Al Hamadi 1,* and Nada Eltaiba 1,2',{b:true,size:20,al:AlignmentType.LEFT,after:80}));
+for(const t of ['1 Department of Social Work, German Jordanian University, Amman, Jordan','2 The University of Western Australia, Perth, WA 6009, Australia','* Correspondence: alihamadi171@gmail.com'])kids.push(para(t,{size:16,al:AlignmentType.LEFT,after:20}));
+kids.push(para('',{after:200}));
   kids.push(para([run('Abstract: ',{b:true,size:18}),run(cite(abstract),{size:18})],{after:120}));continue}
  if(l.startsWith('@keywords ')){kids.push(para([run('Keywords: ',{b:true,size:18}),run(l.slice(10),{size:18})],{after:300}));continue}
  if(l.startsWith('@table ')){kids.push(...table(T[l.slice(7)]));continue}

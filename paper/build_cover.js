@@ -1,6 +1,6 @@
 const fs=require('fs');const d=require('docx');const {Document,Packer,Paragraph,TextRun,PageBreak}=d;const F='Palatino Linotype';
 const p=(t,o={})=>new Paragraph({spacing:{after:o.after??160},children:[new TextRun({text:t,font:F,size:o.size||22,bold:o.b,italics:o.i})]});
-const kids=[p('Title page (upload separately from the anonymised manuscript)',{b:true,size:24}),
+const kids=[p('Title page',{b:true,size:24}),
 p('Title: “I Could Support Myself”: Economic Participation, Provider Roles and Psychosocial Well-Being among Older Syrian Refugees in Jordan'),
 p('Article type: Article (original research)'),p('Target journal: Social Sciences (MDPI), section International Migration'),
 p('Authors: Ali Ahmad Al Hamadi 1,* and Nada Eltaiba 1,2'),

@@ -8,6 +8,6 @@ p('1 Department of Social Work, German Jordanian University, Amman, Jordan'),
 p('2 The University of Western Australia, Perth, WA 6009, Australia'),
 p('* Correspondence: alihamadi171@gmail.com'),
 p('Author contributions: Conceptualization, methodology, investigation, data curation, formal analysis and writing — original draft: A.A.A.H.; supervision, validation and writing — review and editing: N.E. All authors have read and agreed to the submitted version of the manuscript.'),
-p('Ethics: Institutional Review Board, German Jordanian University — protocol code [insert], date of approval [insert].'),
+p('Ethics: Research proposal approved by the Graduate Studies Council, German Jordanian University (Ticket No. 88761; approval communicated 12 February 2026; effective from the first semester of 2025/2026).'),
 new Paragraph({children:[new PageBreak()]}),p('Cover letter',{b:true,size:24})].concat(fs.readFileSync('cover.txt','utf8').split('\n\n').map(t=>p(t)));
 Packer.toBuffer(new Document({sections:[{children:kids}]})).then(b=>{fs.writeFileSync(process.argv[2],b);console.log('ok')});

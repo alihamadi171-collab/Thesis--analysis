@@ -1,7 +1,7 @@
 const fs=require('fs');const d=require('docx');
 const {Document,Packer,Paragraph,TextRun,Table,TableRow,TableCell,WidthType,BorderStyle,AlignmentType,Footer,PageNumber,LineRuleType}=d;
 const F='Palatino Linotype';
-const R=JSON.parse(fs.readFileSync('refs.json'));const T=JSON.parse(fs.readFileSync('tables.json'));const BM=JSON.parse(fs.readFileSync('backmatter.json'));
+const R=JSON.parse(fs.readFileSync('refs.json'));const T=JSON.parse(fs.readFileSync('tables.json'));const BM=JSON.parse(fs.readFileSync('backmatter.json'));const M=JSON.parse(fs.readFileSync('refs_mdpi.json'));
 const num={};let n=0;
 const src=fs.readFileSync('paper_content.txt','utf8');
 function cite(t){return t.replace(/\{([^}]+)\}/g,(_,g)=>{const ns=g.split(',').map(k=>{if(!num[k])num[k]=++n;return num[k];}).sort((a,b)=>a-b);
@@ -27,7 +27,7 @@ for(const raw of src.split('\n')){const l=raw.trim();if(!l)continue;
  kids.push(para(cite(l),{ind:{firstLine:425}}));}
 kids.push(para('References',{b:true,size:20,al:AlignmentType.LEFT,before:240,kn:true}));
 const order=Object.entries(num).sort((a,b)=>a[1]-b[1]);
-for(const [k,i] of order)kids.push(para(`${i}.\t${R.refs[k]}`,{size:17,al:AlignmentType.LEFT,ind:{left:425,hanging:425},after:40}));
+for(const [k,i] of order)kids.push(para(`${i}.\t${M[k]}`,{size:17,al:AlignmentType.LEFT,ind:{left:425,hanging:425},after:40}));
 console.log('refs cited',order.length,'of',R.order.length);
 const doc=new Document({creator:'',title:title,sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:1417,bottom:1417,left:1531,right:1531}}},
  footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.CENTER,children:[new TextRun({children:[PageNumber.CURRENT],font:F,size:16})]})]})},children:kids}]});
